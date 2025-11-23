@@ -56,9 +56,9 @@ plt.legend(title='Customer Segment', bbox_to_anchor=(1.05, 1), loc='upper left')
 plt.tight_layout()
 
 # 5. Save the chart
-# dpi=64 with figsize=(8,8) results in 512x512 pixels
-plt.savefig('chart.png', dpi=64, bbox_inches='tight')
-print("Chart saved as chart.png with dimensions 512x512 (approx, depending on tight_layout)")
+# dpi=64 with figsize=(8,8) results in exactly 512x512 pixels
+plt.savefig('chart.png', dpi=64)
+print("Chart saved as chart.png with dimensions 512x512")
 
 # To strictly ensure 512x512 without whitespace issues from tight_layout, 
 # we can force the figure size and save without tight_layout if needed, 
